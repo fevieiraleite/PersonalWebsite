@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "eXPQ3Yc024Q=",
+  "success": true,
+  "projectFilePath": "/home/fevieiraleite/Work/PersonalWebsite/Backend/Portfolio.Api/Portfolio.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/fevieiraleite/.nuget/packages/microsoft.aspnetcore.openapi/10.0.4/microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "/home/fevieiraleite/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/home/fevieiraleite/.nuget/packages/scalar.aspnetcore/2.14.4/scalar.aspnetcore.2.14.4.nupkg.sha512",
+    "/home/fevieiraleite/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.4/microsoft.aspnetcore.app.ref.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
